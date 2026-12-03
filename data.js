@@ -82,16 +82,6 @@ const coaches = [
     },
     {
         id: 9,
-        name: "Jude Edward",
-        specialty: "Coach",
-        bio: "Train your body. Build your mind.",
-        focus: ["flexibility-mobility", "body-transformation", "strength-performance"],
-        image: "image/Jude.jpg",
-        experience: "2+ years",
-        certifications: ["NCSF CPT", "NCSF Sports Nutrition Specialist", "NCSF Strength and Conditioning Coach", "Master of Counselling", "Advanced Certificate in Learning and Performance", "Evolt 360 Certified"]
-    },
-    {
-        id: 10,
         name: "Sim Hui",
         specialty: "Coach",
         bio: "True success isn't defined by how you show up on your best days, but how you fight through your worst.",
@@ -695,6 +685,14 @@ const testimonials = [
         coachId: 4,  // Reference to coach ID
         rating: 5,
         text: "I have really enjoyed training with Sarah! She pays close attention to my form during every exercise and corrects me immediately, which makes me feel safe and confident that I'm doing each movement correctly. What I appreciate most is that she never pushes me to lift heavier before I am ready. She carefully observes my progress and only increases the weights when she knows I can handle them. She also shares practical nutrition tips on what to eat to support my fitness goals, which has been really helpful. She's patient, encouraging, and genuinely cares about helping her clients improve. I highly recommend her to anyone looking for a knowledgeable and supportive personal trainer!",
+        date: "2026-08-03"
+    },
+    {
+        id: 72,
+        clientName: "Iskandar",
+        coachId: 8,  // Reference to coach ID
+        rating: 5,
+        text: "I've trained with Natasha for several months now, and I'm thoroughly pleased with both the results and the experience. She has a wealth of fitness knowledge and keeps a keen focus on my individual needs and goals. She pushes me beyond what I thought I was capable of and has built my confidence in the gym. Her programming is detailed and thouroughly planned, and she is meticulous in how she coaches each session, with close attention to form annd technique. She adapts the program as I progress, explains the reasoning behind each exercise, and keeps sessions motivating and enjoyable. Training with Natasha has been one of the best decisions of my fitness journey, and I'd highly recommend her to anyone looking for a results-driven, personalised coaching.",
         date: "2026-08-03"
     }
     // Add more testimonials as they come in

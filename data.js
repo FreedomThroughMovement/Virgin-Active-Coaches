@@ -55,20 +55,20 @@ const coaches = [
         name: "Ryan Faiz",
         specialty: "Coach",
         bio: "Stronger. Healthier. Confident. I'll guide you to move better, perform better and live stronger.",
-        focus: ["body-transformation", "strength-performance", "race-preparation", "senior-training", "nutrition", "sports-performance"],
+        focus: ["body-transformation", "strength-performance", "race-preparation", "senior-training", "nutrition", "sports-performance", "pre-natal"],
         image: "image/Ryan.jpg",
         experience: "2+ years",
-        certifications: ["ACE CPT", "ACE Senior Fitness Specialist", "ACE Weight Management Specialist", "ACE Fitness Nutrition Specialist", "ACE Corrective Exercise Specialist", "Evolt 360 Specialist", "Hyrox level 1 Coach"]
+        certifications: ["ACE CPT", "ACE Senior Fitness Specialist", "ACE Weight Management Specialist", "ACE Fitness Nutrition Specialist", "ACE Corrective Exercise Specialist", "ISA Pregnant and Postpartum Exercise Specialist", "Evolt 360 Specialist", "Hyrox level 1 Coach"]
     },
     {
         id: 7,
         name: "Luke Lee",
         specialty: "Coach",
         bio: "It's all about improving on what's been and making it better for what's to come.",
-        focus: ["functional-strength", "hybrid-performance", "flexibility-mobility", "strength-performance"],
+        focus: ["functional-strength", "hybrid-performance", "flexibility-mobility", "strength-performance", "nutrition"],
         image: "image/Luke.jpg",
         experience: "10+ years",
-        certifications: ["ACE CPT", "NASM CPT", "Functional Tools Coach", "Corrective Strategy Level 1", "Kettlebell level 1", "Weightlifting Foundations", "Zumba B1 Instructor"]
+        certifications: ["ACE CPT", "NASM CPT", "FEA Exercise Nutrition Coach", "Functional Tools Coach", "Corrective Strategy Level 1", "Kettlebell level 1", "Weightlifting Foundations", "Zumba B1 Instructor"]
     },
     {
         id: 8,
